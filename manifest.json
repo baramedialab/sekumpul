@@ -1,7 +1,7 @@
 {
   "id": "https://www.sekumpul.web.id/",
-  "name": "Pojok 5 Rajab",
-  "short_name": "Pojok 5 Rajab",
+  "name": "Relawan",
+  "short_name": "Relawan",
   "description": "Informasi posko, rest area, penginapan gratis, layanan darurat, dan momen perjalanan 5 Rajab Sekumpul.",
   "start_url": "https://www.sekumpul.web.id/?source=pwa",
   "scope": "https://www.sekumpul.web.id/",
